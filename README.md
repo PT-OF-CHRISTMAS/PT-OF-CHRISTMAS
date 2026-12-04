@@ -19,9 +19,11 @@ _MOST JOLLY PONIES !_
 <p align="center"
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Untitled1504_20261204151129.png" width="310"
 
-ㅤ🎄ㅤ[i-Zach](https://github.com/i-Zach) is ON THE NAUGHTY LIST
+ㅤ🎄ㅤ[@i-Zach](https://github.com/i-Zach) is ON THE NAUGHTY LIST
 
 <p align="center"
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310557340583300.gif" width="350"
 <p align="center"
+                       
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Untitled1504_20261204151149.png" width="350"
+ㅤ🎄ㅤ[@Meowpilled](https://github.com/MEOWPILLED)ㅤis ON THE NICE LIST
