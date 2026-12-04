@@ -12,7 +12,8 @@ i will be having my strawpage taken off my profile once i get a significant amou
 $\color{##921212}{SPECIAL}$ $\color{#921212}{CATEGORIES}$ 
 
 _MOST JOLLY PONIES !_
-ㅤ🎄ㅤ[@DEBTHVERIFIED](https://github.com/DEBTHVERIFIED)
+
+🎄ㅤ[@DEBTHVERIFIED](https://github.com/DEBTHVERIFIED)
 
 <p align="center"
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310557340583300.gif" width="350">
@@ -25,12 +26,13 @@ _MOST JOLLY PONIES !_
 🎄[@DYNAMIC-OPERATIVE-MOTHERBOARD](https://github.com/DYNAMIC-OPERATIVE-MOTHERBOARD)
 is ON THE NAUGHTY LIST
 
-ㅤ🎄ㅤ[@MILLICIOUS](https://github.com/MILLICIOUS)ㅤis ON THE NAUGHTY LIST
+ㅤ🎄[@MILLICIOUS](https://github.com/MILLICIOUS)
+is ON THE NAUGHTY LIST
 
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310557340583300.gif" width="350"
 <p align="center"
 
-<p align="center"
+<p align=center"
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Untitled1504_20261204151149.png" width="350"
 <p align="center"
                        
