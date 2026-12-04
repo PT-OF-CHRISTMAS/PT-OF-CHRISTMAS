@@ -15,6 +15,8 @@ _MOST JOLLY PONIES !_
 
 🎄ㅤ[@DEBTHVERIFIED](https://github.com/DEBTHVERIFIED)
 
+🎄ㅤ[@Coinsflips](https://github.com/Coinsflips)
+
 <p align="center"
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310557340583300.gif" width="350">
 
@@ -49,6 +51,9 @@ is ON THE NICE LIST
 is ON THE NICE LIST
 
 ㅤ🎄[@DEBTHVERIFIED](https://github.com/DEBTHVERIFIED)
+is ON THE NICE LIST
+
+ㅤ🎄[@Coinsflips](https://github.com/Coinsflips)
 is ON THE NICE LIST
 
 ㅤ🎄[@kittydummy](https://github.com/kittydummy)
