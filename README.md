@@ -15,5 +15,8 @@ _MOST JOLLY PONIES !_
 
 <p align="center"
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310499904169780.jpg" width="350">
+
 <p align="center"
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Untitled1504_20261204151129.png" width="350"
+
+— 🎄
