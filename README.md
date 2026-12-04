@@ -1,6 +1,6 @@
 <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310538738521276.gif" width="150">ㅤ<div align="center">
   </p>
-Hello, welcome to PT-OF-CHRISTMAS, I hope everyone is already having an amazing December and Christmas :), this will be a fun nomination account for you and friends!
+Hello, welcome to PT-OF-CHRISTMAS.
 <div>
   
 <div align="center">
