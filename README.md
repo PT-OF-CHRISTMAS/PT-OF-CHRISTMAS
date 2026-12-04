@@ -9,7 +9,7 @@ i will be having my strawpage taken off my profile once i get a significant amou
 </div>
  <p align="center"
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310499904169780.jpg" width="350">ㅤ 
-# $\color{##921212}{SPECIAL}$ $\color{#921212}{CATEGORIES}$ 
+#$\color{##921212}{SPECIAL}$ $\color{#921212}{CATEGORIES}$ 
 
 _MOST JOLLY PONIES !_
 
