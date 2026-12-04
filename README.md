@@ -30,3 +30,5 @@ _MOST JOLLY PONIES !_
                        
 ㅤ🎄ㅤ[@Meowfilled](https://github.com/MEOWfILLED)
 is ON THE NICE LIST
+ㅤ🎄ㅤ[@JEVERUS](https://github.com/jeverus)
+is ON THE NICE LIST
