@@ -1,4 +1,4 @@
-<div align="center"><img src="https://files.catbox.moe/ehn4bc.png" width="350">ㅤ<div align="center">
+<div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310538738521276.gif" width="350">ㅤ<div align="center">
   </p>
 Hello, welcome to PT-OF-CHRISTMAS, I hope everyone is already having an amazing December and Christmas :), this will be a fun nomination account for you and friends!
 <div>
