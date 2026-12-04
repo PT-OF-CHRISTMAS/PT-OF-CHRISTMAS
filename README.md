@@ -19,8 +19,9 @@ _MOST JOLLY PONIES !_
 <p align="center"
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Untitled1504_20261204151129.png" width="310"
 
-ㅤ🎄ㅤ[@i-Zach](https://github.com/i-Zach) is ON THE NAUGHTY LIST
-ㅤ🎄ㅤ[@DYNAMIC-OPERATIVE-MOTHERBOARD](https://github.com/DYNAMIC-OPERATIVE-MOTHERBOARD)ㅤis ON THE NAUGHTY LIST
+ㅤ🎄[@i-Zach](https://github.com/i-Zach) is ON THE NAUGHTY LIST
+
+🎄[@DYNAMIC-OPERATIVE-MOTHERBOARD](https://github.com/DYNAMIC-OPERATIVE-MOTHERBOARD)ㅤis ON THE NAUGHTY LIST
 
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310557340583300.gif" width="350"
 <p align="center"
@@ -29,7 +30,8 @@ _MOST JOLLY PONIES !_
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Untitled1504_20261204151149.png" width="350"
 <p align="center"
                        
-ㅤ🎄ㅤ[@Meowfilled](https://github.com/MEOWfILLED)
+ㅤ🎄[@Meowfilled](https://github.com/MEOWfILLED)
 is ON THE NICE LIST
-ㅤ🎄ㅤ[@JEVERUS](https://github.com/jeverus)
+
+ㅤ🎄[@JEVERUS](https://github.com/jeverus)
 is ON THE NICE LIST
