@@ -28,5 +28,5 @@ _MOST JOLLY PONIES !_
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Untitled1504_20261204151149.png" width="350"
 <p align="center"
                        
-ㅤ🎄ㅤ[@Meowpilled](https://github.com/MEOWPILLED)
+ㅤ🎄ㅤ[@Meowfilled](https://github.com/MEOWfILLED)
 is ON THE NICE LIST
