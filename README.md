@@ -21,7 +21,8 @@ _MOST JOLLY PONIES !_
 
 ㅤ🎄[@i-Zach](https://github.com/i-Zach) is ON THE NAUGHTY LIST
 
-🎄[@DYNAMIC-OPERATIVE-MOTHERBOARD](https://github.com/DYNAMIC-OPERATIVE-MOTHERBOARD)ㅤis ON THE NAUGHTY LIST
+🎄[@DYNAMIC-OPERATIVE-MOTHERBOARD](https://github.com/DYNAMIC-OPERATIVE-MOTHERBOARD)
+is ON THE NAUGHTY LIST
 
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310557340583300.gif" width="350"
 <p align="center"
