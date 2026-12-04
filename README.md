@@ -4,8 +4,12 @@
 
   <div align="center">
   </p>
-Hello, welcome to PT-OF-CHRISTMAS, I hope everyone is already having an amazing December and Christmas :), this will be a fun nomination account for you and frirnds!
-———
+Hello, welcome to PT-OF-CHRISTMAS, I hope everyone is already having an amazing December and Christmas :), this will be a fun nomination account for you and friends!
+
+
+
+
+
 
     
 i will be having my strawpage taken off my profile once i get a significant amount of people sending me nominations, since i am only one person running this account and will get drained easily, and then i will open my strawpage again when i finish putting everyone! 
