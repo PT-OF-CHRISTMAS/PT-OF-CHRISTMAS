@@ -1,16 +1,18 @@
-## Hi there 👋
+<div align="center">ㅤㅤㅤㅤ
+  
+<img src="https://files.catbox.moe/ehn4bc.png" width="350">ㅤ 
 
-<!--
-**PT-OF-CHRISTMAS/PT-OF-CHRISTMAS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <div align="center">
+  </p>
+Hello, welcome to PT-OF-CHRISTMAS, I hope everyone is already having an amazing December and Christmas :), this will be a fun nomination account for you and frirnds!
+———
 
-Here are some ideas to get you started:
+    
+i will be having my strawpage taken off my profile once i get a significant amount of people sending me nominations, since i am only one person running this account and will get drained easily, and then i will open my strawpage again when i finish putting everyone! 
+   </details>
+</div>
+ <p align="center"
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+
