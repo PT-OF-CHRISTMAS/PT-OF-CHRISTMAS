@@ -17,6 +17,12 @@ _MOST JOLLY PONIES !_
 
 🎄ㅤ[@Coinsflips](https://github.com/Coinsflips)
 
+🎄ㅤ[@TastyReality](https://github.com/TastyReality)
+
+🎄ㅤ[@Enchantyy](https://github.com/Enchantyy)
+
+🎄ㅤ[@sa9arata](https://github.com/sa9arata)
+
 <p align="center"
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310557340583300.gif" width="350">
 
@@ -33,6 +39,23 @@ is ON THE NAUGHTY LIST
 
 ㅤ🎄[@townley](https://github.com/townley)
 is ON THE NAUGHTY LIST
+
+ㅤ🎄[@dr-vanta](https://github.com/dr-vanta)
+is ON THE NAUGHTY LIST
+
+ㅤ🎄ㅤ[@coldifiedmc](https://github.com/coldifiedmc)
+is ON THE NAUGHTY LIST
+
+🎄ㅤ[@coldifiedmc](https://github.com/coldifiedmc)
+is ON THE NAUGHTY LIST
+
+🎄ㅤ[@voidpup](https://github.com/voidpup)
+is ON THE NAUGHTY LIST
+
+🎄ㅤ[@LCB67](https://github.com/LCB67)
+is ON THE NAUGHTY LIST
+
+🎄ㅤ[@rolzach](https://github.com/rolzach)ㅤis ON THE NAUGHTY LIST
 
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310557340583300.gif" width="350"
 <p align="center"
