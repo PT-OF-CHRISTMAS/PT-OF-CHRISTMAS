@@ -36,3 +36,6 @@ is ON THE NICE LIST
 
 ㅤ🎄[@JEVERUS](https://github.com/jeverus)
 is ON THE NICE LIST
+
+ㅤ🎄[@dearvoidstar](https://github.com/dearvoidstar)
+is ON THE NICE LIST
