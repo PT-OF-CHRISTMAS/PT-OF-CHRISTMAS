@@ -60,5 +60,5 @@ is ON THE NICE LIST
 ㅤ🎄[@autopskeis](https://github.com/autopskeis)
 is ON THE NICE LIST
 
-ㅤ🎄[@paledove](https://github.com/paledove)
+ㅤ🎄[@MistNot](https://github.com/MistNot)
 is ON THE NICE LIST
