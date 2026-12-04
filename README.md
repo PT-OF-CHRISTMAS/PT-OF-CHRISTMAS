@@ -8,7 +8,7 @@ Hello, welcome to PT-OF-CHRISTMAS, I hope everyone is already having an amazing 
 i will be having my strawpage taken off my profile once i get a significant amount of people sending me nominations, since i am only one person running this account and will get drained easily, and then i will open my strawpage again when i finish putting everyone! 
 </div>
  <p align="center"
- <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310499904169780.jpg" width="350">ㅤ 
+ <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310557340583300.gif" width="350">ㅤ 
 $\color{##921212}{SPECIAL}$ $\color{#921212}{CATEGORIES}$ 
 
 _MOST JOLLY PONIES !_
