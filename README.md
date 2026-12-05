@@ -1,6 +1,6 @@
 <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310538738521276.gif" width="150">ㅤ<div align="center">
   </p>
-Hello, welcome to PT-OF-CHRISTMAS.
+updated 12/2/26
 <div>
   
 <div align="center">
@@ -27,6 +27,11 @@ _MOST JOLLY PONIES !_
 
 🎄ㅤ[@DOR-fic](https://github.com/DOR-fic)
 
+🎄ㅤ[@T0R4X](https://github.com/T0R4X)
+
+🎄ㅤ[@SwansSorrow](https://github.com/SwansSorrow)
+
+🎄ㅤ[@Chemicalshot](https://github.com/Chemicalshot)
 
 <p align="center"
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310557340583300.gif" width="350">
@@ -76,6 +81,12 @@ is ON THE NAUGHTY LIST
 
 🎄ㅤ[@T0R4X](https://github.com/T0R4X)
 is ON THE NAUGHTY LIST
+
+🎄ㅤ[@soomiboo](https://github.com/soomiboo)
+is ON THE NAUGHTY LIST
+
+🎄ㅤ[@Aspenolia](https://github.com/Aspenolia)
+is ON THE NAUGHTY LIST
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310557340583300.gif" width="350"
 <p align="center"
 
@@ -120,4 +131,13 @@ is ON THE NICE LIST
 is ON THE NICE LIST
 
 ㅤ🎄[@BittersweetLetters](https://github.com/BittersweetLetters)
+is ON THE NICE LIST
+
+ㅤ🎄[@illrotinthesnow](https://github.com/illrotinthesnow)
+is ON THE NICE LIST
+
+ㅤ🎄[@Chemicalshot](https://github.com/Chemicalshot)
+is ON THE NICE LIST
+
+ㅤ🎄[@iTrappedfan](https://github.com/iTrappedfan)
 is ON THE NICE LIST
