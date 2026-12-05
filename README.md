@@ -87,6 +87,21 @@ is ON THE NAUGHTY LIST
 
 🎄ㅤ[@Aspenolia](https://github.com/Aspenolia)
 is ON THE NAUGHTY LIST
+
+🎄ㅤ[@sweetrollcosmo](https://github.com/sweetrollcosmo)
+is ON THE NAUGHTY LIST
+
+🎄ㅤ[@vilicaleb](https://github.com/vilicaleb)
+is ON THE NAUGHTY LIST
+
+🎄ㅤ[@Kurokaori](https://github.com/Kurokaori)
+is ON THE NAUGHTY LIST
+
+🎄ㅤ[@z4warud0](https://github.com/z4warud0)
+is ON THE NAUGHTY LIST
+
+🎄ㅤ[@ivanbadthingz](https://github.com/ivanbadthingz)
+is ON THE NAUGHTY LIST
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310557340583300.gif" width="350"
 <p align="center"
 
@@ -140,4 +155,19 @@ is ON THE NICE LIST
 is ON THE NICE LIST
 
 ㅤ🎄[@iTrappedfan](https://github.com/iTrappedfan)
+is ON THE NICE LIST
+
+ㅤ🎄[@6deaths](https://github.com/6deaths)
+is ON THE NICE LIST
+
+ㅤ🎄[@Soldier-Teto](https://github.com/Soldier-Teto)
+is ON THE NICE LIST
+
+ㅤ🎄[@yourlovelyscenecoreshayla1111](https://github.com/yourlovelyscenecoreshayla1111)
+is ON THE NICE LIST
+
+ㅤ🎄[@StanleyCaboose](https://github.com/StanleyCaboose)
+is ON THE NICE LIST
+
+ㅤ🎄[@jazzymage](https://github.com/jazzymage)
 is ON THE NICE LIST
