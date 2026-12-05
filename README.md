@@ -25,6 +25,9 @@ _MOST JOLLY PONIES !_
 
 🎄ㅤ[@sspacedoutz](https://github.com/sspacedoutz)
 
+🎄ㅤ[@DOR-fic](https://github.com/DOR-fic)
+
+
 <p align="center"
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310557340583300.gif" width="350">
 
@@ -63,6 +66,15 @@ is ON THE NAUGHTY LIST
 is ON THE NAUGHTY LIST
 
 🎄ㅤ[@NocturnalWhisper](https://github.com/NocturnalWhisper)
+is ON THE NAUGHTY LIST
+
+🎄ㅤ[@SONNELLINOENTHUSIAST](https://github.com/SONNELLINOENTHUSIAST)
+is ON THE NAUGHTY LIST
+
+🎄ㅤ[@SwansSorrow](https://github.com/SwansSorrow)
+is ON THE NAUGHTY LIST
+
+🎄ㅤ[@T0R4X](https://github.com/T0R4X)
 is ON THE NAUGHTY LIST
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310557340583300.gif" width="350"
 <p align="center"
@@ -105,4 +117,7 @@ is ON THE NICE LIST
 is ON THE NICE LIST
 
 ㅤ🎄[@L0VES1CKk](https://github.com/L0VES1CKk)
+is ON THE NICE LIST
+
+ㅤ🎄[@BittersweetLetters](https://github.com/BittersweetLetters)
 is ON THE NICE LIST
