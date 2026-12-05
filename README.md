@@ -61,6 +61,9 @@ is ON THE NAUGHTY LIST
 
 🎄ㅤ[@0SEVN7](https://github.com/0SEVN7)
 is ON THE NAUGHTY LIST
+
+🎄ㅤ[@NocturnalWhisper](https://github.com/NocturnalWhisper)
+is ON THE NAUGHTY LIST
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310557340583300.gif" width="350"
 <p align="center"
 
