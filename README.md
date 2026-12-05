@@ -102,6 +102,13 @@ is ON THE NAUGHTY LIST
 
 🎄ㅤ[@ivanbadthingz](https://github.com/ivanbadthingz)
 is ON THE NAUGHTY LIST
+
+🎄ㅤ[@andreslopper](https://github.com/andreslopper)
+is ON THE NAUGHTY LIST
+
+🎄ㅤ[@disorderlyfashion](https://github.com/disorderlyfashion)
+is ON THE NAUGHTY LIST
+
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310557340583300.gif" width="350"
 <p align="center"
 
@@ -170,4 +177,13 @@ is ON THE NICE LIST
 is ON THE NICE LIST
 
 ㅤ🎄[@jazzymage](https://github.com/jazzymage)
+is ON THE NICE LIST
+
+ㅤ🎄[@WalkingCorps](https://github.com/WalkingCorps)
+is ON THE NICE LIST
+
+ㅤ🎄[@MMmozzrellaA](https://github.com/MMmozzrellaA)
+is ON THE NICE LIST
+
+ㅤ🎄[@FormerGardens](https://github.com/FormerGardens)
 is ON THE NICE LIST
