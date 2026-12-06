@@ -114,8 +114,7 @@ is ON THE NAUGHTY LIST
 <p align="center"<div align="center">
 
 <p align=center"
- <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Untitled1504_20261204151149.png" width="350"
-<p align="center"
+ <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Untitled1504_20261204151149.png" width="350"<p align="center"
                        
 ㅤ🎄[@Meowfilled](https://github.com/MEOWfILLED)
 is ON THE NICE LIST
