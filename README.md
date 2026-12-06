@@ -38,6 +38,7 @@ _MOST JOLLY PONIES !_
 
 <p align="center"
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Untitled1504_20261204151129.png" width="310"
+ 
 
 ㅤ🎄[@i-Zach](https://github.com/i-Zach) is ON THE NAUGHTY LIST
 
