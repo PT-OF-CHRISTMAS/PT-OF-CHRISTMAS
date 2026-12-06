@@ -39,6 +39,9 @@ _MOST JOLLY PONIES !_
 🎄ㅤ[@DollsMassacre](https://github.com/DollsMassacre)
 
 
+_double hell triple hell naughty list_
+🎄ㅤ[@sl4shingutz](https://github.com/sl4shingutz)
+
 <p align="center"
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310557340583300.gif" width="350">
 
