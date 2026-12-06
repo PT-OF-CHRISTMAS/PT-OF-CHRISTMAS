@@ -145,6 +145,18 @@ is ON THE NAUGHTY LIST
 
 🎄ㅤ[@MissingTextuer](https://github.com/MissingTextuer)
 is ON THE NAUGHTY LIST
+
+🎄ㅤ[@1luvcoffee](https://github.com/1luvcoffee)
+is ON THE NAUGHTY LIST
+
+🎄ㅤ[@saiiyori](https://github.com/saiiyori)
+is ON THE NAUGHTY LIST
+
+🎄ㅤ[@chudskies](https://github.com/chudskies)
+is ON THE NAUGHTY LIST
+
+🎄ㅤ[@WICKEDPUP](https://github.com/WICKEDPUP)
+is ON THE NAUGHTY LIST
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310557340583300.gif" width="350"
 <p align="center"<div align="center">
 
