@@ -36,6 +36,8 @@ _MOST JOLLY PONIES !_
 
 🎄ㅤ[@sweetdovey](https://github.com/sweetdovey)
 
+🎄ㅤ[@DollsMassacre](https://github.com/DollsMassacre)
+
 
 <p align="center"
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310557340583300.gif" width="350">
@@ -236,4 +238,7 @@ is ON THE NICE LIST
 is ON THE NICE LIST
 
 ㅤ🎄[@rvseII](https://github.com/rvseII)
+is ON THE NICE LIST
+
+ㅤ🎄[@DollsMassacre](https://github.com/DollsMassacre)
 is ON THE NICE LIST
