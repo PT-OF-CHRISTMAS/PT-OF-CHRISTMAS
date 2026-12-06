@@ -246,8 +246,17 @@ is ON THE NICE LIST
 ㅤ🎄[@R0DRICK-HEFFLEY](https://github.com/R0DRICK-HEFFLEY)
 is ON THE NICE LIST
 
-ㅤ🎄[@rvseII](https://github.com/rvseII)
+ㅤ🎄[@rvsseII](https://github.com/rvseII)
 is ON THE NICE LIST
 
 ㅤ🎄[@DollsMassacre](https://github.com/DollsMassacre)
+is ON THE NICE LIST
+
+ㅤ🎄[@hauntwick](https://github.com/hauntwick)
+is ON THE NICE LIST
+
+ㅤ🎄[@thesorrowingbody](https://github.com/thesorrowingbody)
+is ON THE NICE LIST
+
+ㅤ🎄[@SUNBAESASUKE](https://github.com/SUNBAESASUKE)
 is ON THE NICE LIST
