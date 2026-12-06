@@ -111,6 +111,12 @@ is ON THE NAUGHTY LIST
 🎄ㅤ[@disorderlyfashion](https://github.com/disorderlyfashion)
 is ON THE NAUGHTY LIST
 
+🎄ㅤ[@laceduppup](https://github.com/laceduppup)
+is ON THE NAUGHTY LIST
+
+🎄ㅤ[@infoslov](https://github.com/infoslov)
+is ON THE NAUGHTY LIST
+
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310557340583300.gif" width="350"
 <p align="center"<div align="center">
 
@@ -189,4 +195,22 @@ is ON THE NICE LIST
 is ON THE NICE LIST
 
 ㅤ🎄[@FormerGardens](https://github.com/FormerGardens)
+is ON THE NICE LIST
+
+ㅤ🎄[@hollylace](https://github.com/hollylace)
+is ON THE NICE LIST
+
+ㅤ🎄[@silencedlove](https://github.com/silencedlove)
+is ON THE NICE LIST
+
+ㅤ🎄[@S0larSicle](https://github.com/S0larSicle)
+is ON THE NICE LIST
+
+ㅤ🎄[@N0VALIT3](https://github.com/N0VALIT3)
+is ON THE NICE LIST
+
+ㅤ🎄[@rosesnchampagne](https://github.com/rosesnchampagne)
+is ON THE NICE LIST
+
+ㅤ🎄[@silencedlove](https://github.com/silencedlove)
 is ON THE NICE LIST
