@@ -157,6 +157,15 @@ is ON THE NAUGHTY LIST
 
 🎄ㅤ[@WICKEDPUP](https://github.com/WICKEDPUP)
 is ON THE NAUGHTY LIST
+
+🎄ㅤ[@injectinemedessa](https://github.com/injectinemedessa)
+is ON THE NAUGHTY LIST
+
+🎄ㅤ[@fou11egacy](https://github.com/fou11egacy)
+is ON THE NAUGHTY LIST
+
+🎄ㅤ[@G0reology](https://github.com/G0reology)
+is ON THE NAUGHTY LIST
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310557340583300.gif" width="350"
 <p align="center"<div align="center">
 
