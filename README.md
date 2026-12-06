@@ -120,7 +120,7 @@ is ON THE NAUGHTY LIST
 🎄ㅤ[@infoslov](https://github.com/infoslov)
 is ON THE NAUGHTY LIST
 
-🎄ㅤ[@VILICALEB](https://github.com/VILICALEB)
+🎄ㅤ[@sweetdovey](https://github.com/sweetdovey)
 is ON THE NAUGHTY LIST
 
 🎄ㅤ[@angeldearest](https://github.com/angeldearest)
@@ -130,6 +130,9 @@ is ON THE NAUGHTY LIST
 is ON THE NAUGHTY LIST
 
 🎄ㅤ[@cowboymountain](https://github.com/cowboymountain)
+is ON THE NAUGHTY LIST
+
+🎄ㅤ[@antoneIIi](https://github.com/antoneIIi)
 is ON THE NAUGHTY LIST
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310557340583300.gif" width="350"
 <p align="center"<div align="center">
@@ -227,4 +230,10 @@ is ON THE NICE LIST
 is ON THE NICE LIST
 
 ㅤ🎄[@silencedlove](https://github.com/silencedlove)
+is ON THE NICE LIST
+
+ㅤ🎄[@R0DRICK-HEFFLEY](https://github.com/R0DRICK-HEFFLEY)
+is ON THE NICE LIST
+
+ㅤ🎄[@rvseII](https://github.com/rvseII)
 is ON THE NICE LIST
