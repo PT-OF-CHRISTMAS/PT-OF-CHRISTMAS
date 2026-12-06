@@ -38,6 +38,11 @@ _MOST JOLLY PONIES !_
 
 🎄ㅤ[@DollsMassacre](https://github.com/DollsMassacre)
 
+🎄ㅤ[@Zt4r-z](https://github.com/Zt4r-z)
+
+🎄ㅤ[@suguruberry](https://github.com/suguruberry)
+
+
 <p align="center"
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310557340583300.gif" width="350">
   
@@ -166,6 +171,9 @@ is ON THE NAUGHTY LIST
 
 🎄ㅤ[@G0reology](https://github.com/G0reology)
 is ON THE NAUGHTY LIST
+
+🎄ㅤ[@deviousduoz](https://github.com/deviousduoz)
+is ON THE NAUGHTY LIST
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310557340583300.gif" width="350"
 <p align="center"<div align="center">
 
@@ -280,4 +288,7 @@ is ON THE NICE LIST
 is ON THE NICE LIST
 
 ㅤ🎄[@SUNBAESASUKE](https://github.com/SUNBAESASUKE)
+is ON THE NICE LIST
+
+ㅤ🎄[@Zt4r-z](https://github.com/Zt4r-z)
 is ON THE NICE LIST
