@@ -53,6 +53,7 @@ _DOUBLE HELL TRIPLE HELL NAUGHTY LIST_
 
 🎄ㅤ[@sl4shingutz](https://github.com/sl4shingutz)
 
+🎄ㅤ[@kalashnicolas](https://github.com/kalashnicolas)
 <p align="center"
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310557340583300.gif" width="350">
 
@@ -176,6 +177,36 @@ is ON THE NAUGHTY LIST
 is ON THE NAUGHTY LIST
 
 🎄ㅤ[@deviousduoz](https://github.com/deviousduoz)
+is ON THE NAUGHTY LIST
+
+🎄ㅤ[@cashreggister](https://github.com/cashreggister)
+is ON THE NAUGHTY LIST
+
+🎄ㅤ[@DucksEatBreads](https://github.com/DucksEatBreads)ㅤ
+is ON THE NAUGHTY LIST
+
+🎄ㅤ[@soapgaz](https://github.com/soapgaz)
+is ON THE NAUGHTY LIST
+
+🎄ㅤ[@vladzej](https://github.com/vladzej)
+is ON THE NAUGHTY LIST
+
+🎄ㅤ[@UNLEASH-NOLI](https://github.com/UNLEASH-NOLI)
+is ON THE NAUGHTY LIST
+
+🎄ㅤ[@zandiik](https://github.com/zandiik)
+is ON THE NAUGHTY LIST
+
+🎄ㅤ[@D3V0TION](https://github.com/D3V0TION)
+is ON THE NAUGHTY LIST
+
+🎄ㅤ[@R3QUI3MSINN3R](https://github.com/R3QUI3MSINN3R)
+is ON THE NAUGHTY LIST
+
+🎄ㅤ[@d3ff97](https://github.com/d3ff97)
+is ON THE NAUGHTY LIST
+
+🎄ㅤ[@](https://github.com/)
 is ON THE NAUGHTY LIST
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310557340583300.gif" width="350"
 <p align="center"<div align="center">
@@ -320,7 +351,7 @@ is ON THE NICE LISTㅤ
 🎄[@B00SF3R](https://github.com/B00SF3R)
 is ON THE NICE LIST
 ㅤ
-🎄[@Heart0fGold](https://github.com/Heart0fGold)
+  🎄[@Heart0fGold](https://github.com/Heart0fGold)
 is ON THE NICE LIST
 
 ㅤ🎄[@ann1hilation](https://github.com/ann1hilation)
