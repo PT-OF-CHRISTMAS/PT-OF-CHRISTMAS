@@ -42,6 +42,9 @@ _MOST JOLLY PONIES !_
 
 🎄ㅤ[@suguruberry](https://github.com/suguruberry)
 
+🎄ㅤ[@sea-shantyyy](https://github.com/sea-shantyyy)
+
+
 
 <p align="center"
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310557340583300.gif" width="350">
@@ -315,4 +318,28 @@ is ON THE NICE LIST
 is ON THE NICE LISTㅤ
 
 🎄[@B00SF3R](https://github.com/B00SF3R)
+is ON THE NICE LIST
+ㅤ
+🎄[@Heart0fGold](https://github.com/Heart0fGold)
+is ON THE NICE LIST
+
+ㅤ🎄[@ann1hilation](https://github.com/ann1hilation)
+is ON THE NICE LIST
+
+ㅤ🎄[@fallenssoul](https://github.com/fallenssoul)
+is ON THE NICE LIST
+
+ㅤ🎄[@forgedshadows](https://github.com/forgedshadows)
+is ON THE NICE LIST
+
+ㅤ🎄[@sea-shantyyy](https://github.com/sea-shantyyy)
+is ON THE NICE LISTㅤ
+
+🎄[@nerdyflowx](https://github.com/nerdyflowx)
+is ON THE NICE LIST
+  
+  🎄[@poisonedritual](https://github.com/poisonedritual)
+is ON THE NICE LISTㅤ
+
+🎄[@LaffyTaffy-0](https://github.com/LaffyTaffy-0)
 is ON THE NICE LIST
