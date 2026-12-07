@@ -206,7 +206,34 @@ is ON THE NAUGHTY LIST
 🎄ㅤ[@d3ff97](https://github.com/d3ff97)
 is ON THE NAUGHTY LIST
 
-🎄ㅤ[@](https://github.com/)
+🎄ㅤ[@corrupteedscall](https://github.com/corrupteedscall)
+is ON THE NAUGHTY LIST
+
+🎄ㅤ[@USofAmerica](https://github.com/USofAmerica)
+is ON THE NAUGHTY LIST
+
+🎄ㅤ[@ivokltz](https://github.com/ivokltz)
+is ON THE NAUGHTY LIST
+
+🎄ㅤ[@turntechtg](https://github.com/turntechtg)
+is ON THE NAUGHTY LIST
+
+🎄ㅤ[@cosmooirl](https://github.com/cosmooirl)
+is ON THE NAUGHTY LIST
+
+🎄ㅤ[@HXTERICRANZZ](https://github.com/HXTERICRANZZ)
+is ON THE NAUGHTY LIST
+
+🎄ㅤ[@itazura-tenshi](https://github.com/itazura-tenshi)
+is ON THE NAUGHTY LIST
+
+🎄ㅤ[@opioiid](https://github.com/opioiid)
+is ON THE NAUGHTY LIST
+
+🎄ㅤ[@Ham-milton](https://github.com/Ham-milton)
+is ON THE NAUGHTY LIST
+
+🎄ㅤ[@kalashnicolas](https://github.com/kalashnicolas)
 is ON THE NAUGHTY LIST
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310557340583300.gif" width="350"
 <p align="center"<div align="center">
