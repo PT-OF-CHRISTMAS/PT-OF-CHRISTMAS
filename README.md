@@ -292,3 +292,27 @@ is ON THE NICE LIST
 
 ㅤ🎄[@Zt4r-z](https://github.com/Zt4r-z)
 is ON THE NICE LIST
+
+ㅤ🎄[@moe-est](https://github.com/moe-est)
+is ON THE NICE LISTㅤ
+
+🎄[@CinnamonSwirlHaze](https://github.com/CinnamonSwirlHaze)
+is ON THE NICE LISTㅤ
+
+🎄[@PIANETLORDS](https://github.com/pianetlords)
+is ON THE NICE LISTㅤ
+
+🎄[@theultimatekohamster](https://github.com/theultimatekohamster)
+is ON THE NICE LISTㅤ
+
+🎄[@victimtwo](https://github.com/victimtwo)
+is ON THE NICE LISTㅤ
+
+🎄[@saucebxsss](https://github.com/saucebxsss)
+is ON THE NICE LIST
+
+ㅤ🎄[@man0fMetal](https://github.com/man0fMetal)
+is ON THE NICE LISTㅤ
+
+🎄[@B00SF3R](https://github.com/B00SF3R)
+is ON THE NICE LIST
