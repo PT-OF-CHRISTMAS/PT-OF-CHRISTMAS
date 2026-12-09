@@ -41,7 +41,7 @@ _DOUBLE HELL TRIPLE HELL NAUGHTY LIST_
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Untitled1504_20261204151129.png" width="310"<div align="center">
  
 
-ㅤ🎄[@i-Zach](https://github.com/i-Zach) is ON THE NAUGHTY LIST
+ㅤ🎄[@V0IBURGERS](https://github.com/V0IDBURGERS) is ON THE NAUGHTY LIST
 
 🎄[@DYNAMIC-OPERATIVE-MOTHERBOARD](https://github.com/DYNAMIC-OPERATIVE-MOTHERBOARD)
 is ON THE NAUGHTY LIST
@@ -422,4 +422,7 @@ is ON THE NICE LIST
 is ON THE NICE LIST
 
 ㅤ🎄[@surfacetensioned](https://github.com/surfacetensioned)
+is ON THE NICE LIST
+
+ㅤ🎄[@2099s](https://github.com/2099s)
 is ON THE NICE LIST
