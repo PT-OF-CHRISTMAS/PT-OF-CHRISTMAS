@@ -14,7 +14,7 @@ $\color{##921212}{SPECIAL}$ $\color{#921212}{CATEGORIES}$
 
 _MOST JOLLY PONIES !_
 
-🎄ㅤ[@DEBTHVERIFIED](https://github.com/DEBTHVERIFIED) [@Coinsflips](https://github.com/Coinsflips) [@TastyReality](https://github.com/TastyReality) [@Enchantyy](https://github.com/Enchantyy) [@sa9arata](https://github.com/sa9arata) [@sspacedoutz](https://github.com/sspacedoutz) [@DOR-fic](https://github.com/DOR-fic) [@T0R4X](https://github.com/T0R4X) [@SwansSorrow](https://github.com/SwansSorrow) [@Chemicalshot](https://github.com/Chemicalshot) [@sweetdovey](https://github.com/sweetdovey) [@DollsMassacre](https://github.com/DollsMassacre) [@Zt4r-z](https://github.com/Zt4r-z) [@suguruberry](https://github.com/suguruberry) [@sea-shantyyy](https://github.com/sea-shantyyy) [@CinnamonSwirlHaze](https://github.com/CinnamonSwirlHaze) [@Ham-milton](https://github.com/Ham-milton) [@Heart0fGold](https://github.com/Heart0fGold) [@f1refist](https://github.com/f1refist) [@MsCarolynne](https://github.com/MsCarolynne) [@Blame-John](https://github.com/Blame-John)[@med-courier](med-courier)[@Flayedrocker](https://github.com/Flayedrocker) [@soukeyeeee](https://github.com/soukeyeeee) [@witchinghourx](https://github.com/witchinghourx) [@TheLongLongHoliday](https://github.com/TheLongLongHoliday) [@xoxo1ia](https://github.com/xoxo1ia)
+🎄ㅤ[@DEBTHVERIFIED](https://github.com/DEBTHVERIFIED) [@Coinsflips](https://github.com/Coinsflips) [@TastyReality](https://github.com/TastyReality) [@Enchantyy](https://github.com/Enchantyy) [@sa9arata](https://github.com/sa9arata) [@sspacedoutz](https://github.com/sspacedoutz) [@DOR-fic](https://github.com/DOR-fic) [@T0R4X](https://github.com/T0R4X) [@SwansSorrow](https://github.com/SwansSorrow) [@Chemicalshot](https://github.com/Chemicalshot) [@sweetdovey](https://github.com/sweetdovey) [@DollsMassacre](https://github.com/DollsMassacre) [@Zt4r-z](https://github.com/Zt4r-z) [@suguruberry](https://github.com/suguruberry) [@sea-shantyyy](https://github.com/sea-shantyyy) [@CinnamonSwirlHaze](https://github.com/CinnamonSwirlHaze) [@Ham-milton](https://github.com/Ham-milton) [@Heart0fGold](https://github.com/Heart0fGold) [@f1refist](https://github.com/f1refist) [@MsCarolynne](https://github.com/MsCarolynne) [@Blame-John](https://github.com/Blame-John)[@med-courier](med-courier)[@Flayedrocker](https://github.com/Flayedrocker) [@soukeyeeee](https://github.com/soukeyeeee) [@witchinghourx](https://github.com/witchinghourx) [@TheLongLongHoliday](https://github.com/TheLongLongHoliday) [@xoxo1ia](https://github.com/xoxo1ia)[@MYBRIGHTESTST4R](https://github.com/MYBRIGHTESTST4R)
 
 
 <p align="center"
@@ -24,8 +24,7 @@ _DOUBLE HELL TRIPLE HELL NAUGHTY LIST_
 
 🎄ㅤ[@sl4shingutz](https://github.com/sl4shingutz)
 
-[@kalashnicolas](https://github.com/kalashnicolas) [@aphnic](https://github.com/aphnic)[@timidcandle](https://github.com/timidcandle)[@UNLEASH-NOLI](https://github.com/UNLEASH-NOLI)[@ivanotherel](https://github.com/ivanotherel)
-
+[@kalashnicolas](https://github.com/kalashnicolas) [@aphnic](https://github.com/aphnic)[@timidcandle](https://github.com/timidcandle)[@UNLEASH-NOLI](https://github.com/UNLEASH-NOLI)[@ivanotherel](https://github.com/ivanotherel)[@sweetprecision](https://github.com/sweetprecision)
 
 <p align="center"
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310557340583300.gif" width="350">
@@ -222,6 +221,15 @@ is ON THE NAUGHTY LIST
 ㅤis ON THE NAUGHTY LIST
 
 🎄ㅤ[@GET-HAXX3D](https://github.com/GET-HAXX3D)ㅤis ON THE NAUGHTY LIST
+
+ㅤ🎄[@honeydewbites](https://github.com/honeydewbites)
+is ON THE NICE LIST
+
+ㅤ🎄[@frankieroirl](https://github.com/frankieroirl)
+is ON THE NICE LIST
+
+ㅤ🎄[@ChanceInMyBed](https://github.com/ChanceInMyBed)
+is ON THE NAUGHTY LIST
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310557340583300.gif" width="350"
 <p align="center"<div align="center">
 
@@ -408,9 +416,6 @@ is ON THE NICE LIST
 is ON THE NICE LIST
 
 ㅤ🎄[@subspace-kisser](https://github.com/subspace-kisser)
-is ON THE NICE LIST
-
-ㅤ🎄[@MYBRIGHTESTST4R](https://github.com/MYBRIGHTESTST4R)
 is ON THE NICE LIST
 
 ㅤ🎄[@KayleighJudas](https://github.com/KayleighJudas)
