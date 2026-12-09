@@ -5,9 +5,9 @@ updated 12/9/26
   
 <div align="center">
 </p>
-Tell me if i missed your strawpage message whenever i update.. i have bad memory 
+Tell me if i missed your strawpage message whenever i update.. i have bad memory.. 
   
-i will be having my strawpage taken off my profile once i get a significant amount of people sending me nominations, since i am only one person running this account and will get drained easily, and then i will open my strawpage again when i finish putting everyone! 
+also i will be having my strawpage taken off my profile once i get a significant amount of people sending me nominations, since i am only one person running this account and will get drained easily, and then i will open my strawpage again when i finish putting everyone! 
 </div>
  <p align="center"
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310557340583300.gif" width="350">ㅤ 
