@@ -381,3 +381,45 @@ is ON THE NICE LISTㅤ
 
 🎄[@LaffyTaffy-0](https://github.com/LaffyTaffy-0)
 is ON THE NICE LIST
+
+ㅤ🎄[@xoxo1ia](https://github.com/xoxo1ia)
+is ON THE NICE LIST
+
+ㅤ🎄[@witheringpetals](https://github.com/witheringpetals)
+is ON THE NICE LIST
+
+ㅤ🎄[@fishyyy3](https://github.com/fishyyy3)
+is ON THE NICE LIST
+
+ㅤ🎄[@twottimey](https://github.com/twottimey)
+is ON THE NICE LIST
+
+ㅤ🎄[@dead-blooming-roses](https://github.com/dead-blooming-roses)
+is ON THE NICE LIST
+
+ㅤ🎄[@pupkang](https://github.com/pupkang)
+is ON THE NICE LIST
+
+ㅤ🎄[@subspace-kisser](https://github.com/subspace-kisser)
+is ON THE NICE LIST
+
+ㅤ🎄[@MYBRIGHTESTST4R](https://github.com/MYBRIGHTESTST4R)
+is ON THE NICE LIST
+
+ㅤ🎄[@KayleighJudas](https://github.com/KayleighJudas)
+is ON THE NICE LIST
+
+ㅤ🎄[@angelicr0t](https://github.com/angelicr0t)
+is ON THE NICE LIST
+
+ㅤ🎄[@pebbledays](https://github.com/pebbledays)
+is ON THE NICE LIST
+
+ㅤ🎄[@Nadd-nadd](https://github.com/Nadd-nadd)
+is ON THE NICE LIST
+
+ㅤ🎄[@frix6x](https://github.com/frix6x)
+is ON THE NICE LIST
+
+ㅤ🎄[@surfacetensioned](https://github.com/surfacetensioned)
+is ON THE NICE LIST
