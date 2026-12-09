@@ -24,7 +24,8 @@ _DOUBLE HELL TRIPLE HELL NAUGHTY LIST_
 
 🎄ㅤ[@sl4shingutz](https://github.com/sl4shingutz)
 
-[@kalashnicolas](https://github.com/kalashnicolas) [@aphnic](https://github.com/aphnic)
+[@kalashnicolas](https://github.com/kalashnicolas) [@aphnic](https://github.com/aphnic)[@timidcandle](https://github.com/timidcandle)[@UNLEASH-NOLI](https://github.com/UNLEASH-NOLI)[@ivanotherel](https://github.com/ivanotherel)
+
 
 <p align="center"
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310557340583300.gif" width="350">
@@ -178,6 +179,9 @@ is ON THE NAUGHTY LIST
 🎄ㅤ[@d3ff97](https://github.com/d3ff97)
 is ON THE NAUGHTY LIST
 
+🎄ㅤ[@skepsuu](https://github.com/skepsuu)
+is ON THE NAUGHTY LIST
+
 🎄ㅤ[@corrupteedscall](https://github.com/corrupteedscall)
 is ON THE NAUGHTY LIST
 
@@ -207,6 +211,17 @@ is ON THE NAUGHTY LIST
 
 🎄ㅤ[@kalashnicolas](https://github.com/kalashnicolas)
 is ON THE NAUGHTY LIST
+
+🎄ㅤ[@finnfxnn](https://github.com/finnfxnn)
+ㅤis ON THE NAUGHTY LIST
+
+🎄ㅤ[@timidcandle](https://github.com/timidcandle)
+ㅤis ON THE NAUGHTY LIST
+
+🎄ㅤ[@pupmikaw](https://github.com/pupmikaw)
+ㅤis ON THE NAUGHTY LIST
+
+🎄ㅤ[@GET-HAXX3D](https://github.com/GET-HAXX3D)ㅤis ON THE NAUGHTY LIST
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310557340583300.gif" width="350"
 <p align="center"<div align="center">
 
