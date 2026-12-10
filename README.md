@@ -1,10 +1,11 @@
 <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310538738521276.gif" width="150">ㅤ<div align="center">
   </p>
-updated 12/9/26
+updated 12/10/26
 <div>
   
 <div align="center">
 </p>
+  hi sorry for slow updates ^.^ !! very busy.. and tired..
 Tell me if i missed your strawpage message whenever i update.. i have bad memory.. 
   
 also i will be having my strawpage taken off my profile once i get a significant amount of people sending me nominations, since i am only one person running this account and will get drained easily, and then i will open my strawpage again when i finish putting everyone! 
@@ -312,7 +313,7 @@ is ON THE NICE LIST
 ㅤ🎄[@FormerGardens](https://github.com/FormerGardens)
 is ON THE NICE LIST
 
-ㅤ🎄[@hollylace](https://github.com/hollylace)
+ㅤ🎄[@rubybunni](https://github.com/rubybunni)
 is ON THE NICE LIST
 
 ㅤ🎄[@silencedlove](https://github.com/silencedlove)
@@ -442,4 +443,28 @@ is ON THE NICE LIST
 is ON THE NICE LIST
 
 ㅤ🎄[@MYBRIGHTESTST4R](https://github.com/MYBRIGHTESTST4R)
+is ON THE NICE LIST
+
+ㅤ🎄[@evbomc](https://github.com/evbomc)
+is ON THE NICE LIST
+
+ㅤ🎄[@DreamsAndRJX](https://github.com/DreamsAndRJX)
+is ON THE NICE LIST
+
+ㅤ🎄[@grimembrace](https://github.com/grimembrace)
+is ON THE NICE LIST
+
+ㅤ🎄[@Avery1sThere](https://github.com/Avery1sThere)
+is ON THE NICE LIST
+
+ㅤ🎄[@STAN-O-WAR](https://github.com/STAN-O-WAR)
+is ON THE NICE LIST
+
+ㅤ🎄[@Jesters-Circus](https://github.com/Jesters-Circus)
+is ON THE NICE LIST
+
+ㅤ🎄[@thehellwemade](https://github.com/thehellwemade)
+is ON THE NICE LIST
+
+ㅤ🎄[@surfacetensioned](https://github.com/surfacetensioned)
 is ON THE NICE LIST
