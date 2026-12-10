@@ -17,7 +17,11 @@ $\color{##921212}{SPECIAL}$ $\color{#921212}{CATEGORIES}$
 
 _MOST JOLLY PONIES !_
 
-🎄ㅤ[@DEBTHVERIFIED](https://github.com/DEBTHVERIFIED) [@Coinsflips](https://github.com/Coinsflips) [@TastyReality](https://github.com/TastyReality) [@Enchantyy](https://github.com/Enchantyy) [@sa9arata](https://github.com/sa9arata) [@sspacedoutz](https://github.com/sspacedoutz) [@DOR-fic](https://github.com/DOR-fic) [@T0R4X](https://github.com/T0R4X) [@SwansSorrow](https://github.com/SwansSorrow) [@Chemicalshot](https://github.com/Chemicalshot) [@sweetdovey](https://github.com/sweetdovey) [@DollsMassacre](https://github.com/DollsMassacre) [@Zt4r-z](https://github.com/Zt4r-z) [@suguruberry](https://github.com/suguruberry) [@sea-shantyyy](https://github.com/sea-shantyyy) [@CinnamonSwirlHaze](https://github.com/CinnamonSwirlHaze) [@Ham-milton](https://github.com/Ham-milton) [@Heart0fGold](https://github.com/Heart0fGold) [@f1refist](https://github.com/f1refist) [@MsCarolynne](https://github.com/MsCarolynne) [@Blame-John](https://github.com/Blame-John)[@med-courier](med-courier)[@Flayedrocker](https://github.com/Flayedrocker) [@soukeyeeee](https://github.com/soukeyeeee) [@witchinghourx](https://github.com/witchinghourx) [@TheLongLongHoliday](https://github.com/TheLongLongHoliday) [@MYBRIGHTESTST4R](https://github.com/MYBRIGHTESTST4R)[@xoxo1ia](https://github.com/xoxo1ia)[@TheDelilahKeen](https://github.com/TheDelilahKeen)[@KayleighJudas](https://github.com/KayleighJudasKayleighJudas)[@l0veis4ika](https://github.com/l0veis4ika)[@Nadd-nadd](https://github.com/Nadd-nadd)
+🎄ㅤ[@DEBTHVERIFIED](https://github.com/DEBTHVERIFIED) [@Coinsflips](https://github.com/Coinsflips) [@TastyReality](https://github.com/TastyReality) [@Enchantyy](https://github.com/Enchantyy) [@sa9arata](https://github.com/sa9arata) [@sspacedoutz](https://github.com/sspacedoutz) [@DOR-fic](https://github.com/DOR-fic) [@T0R4X](https://github.com/T0R4X) [@SwansSorrow](https://github.com/SwansSorrow) [@Chemicalshot](https://github.com/Chemicalshot) [@sweetdovey](https://github.com/sweetdovey) [@DollsMassacre](https://github.com/DollsMassacre) [@Zt4r-z](https://github.com/Zt4r-z) [@suguruberry](https://github.com/suguruberry) [@sea-shantyyy](https://github.com/sea-shantyyy) [@CinnamonSwirlHaze](https://github.com/CinnamonSwirlHaze) [@Ham-milton](https://github.com/Ham-milton) [@Heart0fGold](https://github.com/Heart0fGold) [@f1refist](https://github.com/f1refist) [@MsCarolynne](https://github.com/MsCarolynne) [@Blame-John](https://github.com/Blame-John)[@med-courier](med-courier)[@Flayedrocker](https://github.com/Flayedrocker) [@soukeyeeee](https://github.com/soukeyeeee) [@witchinghourx](https://github.com/witchinghourx) [@TheLongLongHoliday](https://github.com/TheLongLongHoliday) [@MYBRIGHTESTST4R](https://github.com/MYBRIGHTESTST4R)[@xoxo1ia](https://github.com/xoxo1ia)[@TheDelilahKeen](https://github.com/TheDelilahKeen)[@KayleighJudas](https://github.com/KayleighJudasKayleighJudas)[@l0veis4ika](https://github.com/l0veis4ika)[@Nadd-nadd](https://github.com/Nadd-nadd)[@aftercigarettes](https://github.com/aftercigarettes)[@Kyutbie](https://github.com/Kyutbie)[@princezammies](https://github.com/princezammies)[@KABAN0Z](https://github.com/KABAN0Z)
+
+
+
+
 
 
 <p align="center"
@@ -27,7 +31,7 @@ _DOUBLE HELL TRIPLE HELL NAUGHTY LIST_
 
 🎄ㅤ[@sl4shingutz](https://github.com/sl4shingutz)
 
-[@kalashnicolas](https://github.com/kalashnicolas) [@aphnic](https://github.com/aphnic)[@timidcandle](https://github.com/timidcandle)[@UNLEASH-NOLI](https://github.com/UNLEASH-NOLI)[@ivanotherel](https://github.com/ivanotherel)[@sweetprecision](https://github.com/sweetprecision)
+[@kalashnicolas](https://github.com/kalashnicolas) [@aphnic](https://github.com/aphnic)[@timidcandle](https://github.com/timidcandle)[@UNLEASH-NOLI](https://github.com/UNLEASH-NOLI)[@Dandyzworldyuri](https://github.com/Dandyzworldyuri)[@sweetprecision](https://github.com/sweetprecision)
 
 <p align="center"
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310557340583300.gif" width="350">
@@ -36,7 +40,7 @@ _DOUBLE HELL TRIPLE HELL NAUGHTY LIST_
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Untitled1504_20261204151129.png" width="310"<div align="center">
  
 
-ㅤ🎄[@V0IBURGERS](https://github.com/V0IDBURGERS) is ON THE NAUGHTY LIST
+ㅤ🎄[@V0IBURBURGERS) is ON THE NAUGHTY LIST
 
 🎄[@DYNAMIC-OPERATIVE-MOTHERBOARD](https://github.com/DYNAMIC-OPERATIVE-MOTHERBOARD)
 is ON THE NAUGHTY LIST
