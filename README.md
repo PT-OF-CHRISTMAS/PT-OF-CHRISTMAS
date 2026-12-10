@@ -226,12 +226,27 @@ is ON THE NAUGHTY LIST
 🎄ㅤ[@GET-HAXX3D](https://github.com/GET-HAXX3D)ㅤis ON THE NAUGHTY LIST
 
 ㅤ🎄[@honeydewbites](https://github.com/honeydewbites)
-is ON THE NICE LIST
+is ON THE NAUGHTY LIST
 
 ㅤ🎄[@frankieroirl](https://github.com/frankieroirl)
-is ON THE NICE LIST
+is ON THE NAUGHTY LIST
 
 ㅤ🎄[@ChanceInMyBed](https://github.com/ChanceInMyBed)
+is ON THE NAUGHTY LIST
+
+ㅤ🎄[@LAWRlE](https://github.com/LAWRlE)
+is ON THE NUAGHYY LIST
+
+ㅤ🎄[@trickzterrr](https://github.com/trickzterrr)
+is ON THE NAUGHTY LIST
+
+ㅤ🎄[@n2vein3](https://github.com/n2vein3)
+is ON THE NAUGHTY LIST
+
+ㅤ🎄[@freelance-surgeon](https://github.com/freelance-surgeon)
+is ON THE NAUGHTY LIST
+
+ㅤ🎄[@artfufu](https://github.com/artfufu)
 is ON THE NAUGHTY LIST
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310557340583300.gif" width="350"
 <p align="center"<div align="center">
