@@ -40,7 +40,7 @@ _DOUBLE HELL TRIPLE HELL NAUGHTY LIST_
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Untitled1504_20261204151129.png" width="310"<div align="center">
  
 
-ㅤ🎄[@V0IBURBURGERS) is ON THE NAUGHTY LIST
+ㅤ🎄[@V0IBURBURGERS](https://github.com/V0IDBURGERS) is ON THE NAUGHTY LIST
 
 🎄[@DYNAMIC-OPERATIVE-MOTHERBOARD](https://github.com/DYNAMIC-OPERATIVE-MOTHERBOARD)
 is ON THE NAUGHTY LIST
