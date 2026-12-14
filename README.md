@@ -5,7 +5,8 @@ updated 12/10/26
   
 <div align="center">
 </p>
-  hi sorry for slow updates ^.^ !! very busy.. and tired..
+  hello, i womt be updating as well yet because  i am super busy
+  
 Tell me if i missed your strawpage message whenever i update.. i have bad memory.. 
   
 also i will be having my strawpage taken off my profile once i get a significant amount of people sending me nominations, since i am only one person running this account and will get drained easily, and then i will open my strawpage again when i finish putting everyone! 
