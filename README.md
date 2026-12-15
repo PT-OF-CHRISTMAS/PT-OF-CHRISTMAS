@@ -1,11 +1,11 @@
 <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310538738521276.gif" width="150">ㅤ<div align="center">
   </p>
-updated 12/14/26
+updated 12/15/26
 <div>
   
 <div align="center">
 </p>
-  hello, i wont be updating as much yet because  i am super busy and unable to do nominations, but when im back i will be sure to add everyone<3
+  updated today!
   
 Tell me if i missed your strawpage message whenever i update.. i have bad memory.. 
   
