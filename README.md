@@ -253,6 +253,26 @@ is ON THE NAUGHTY LIST
 
 ㅤ🎄[@artfufu](https://github.com/artfufu)
 is ON THE NAUGHTY LIST
+
+🎄ㅤ[@devanreedirl](https://github.com/devanreedirl)ㅤis ON THE NAUGHTY LIST
+
+🎄ㅤ[@MrNovalite](https://github.com/MrNovalite)ㅤis ON THE NAUGHTY LIST
+
+🎄ㅤ[@fizfies](https://github.com/fizfies)ㅤis ON THE NAUGHTY LIST
+
+🎄ㅤ[@themacewielder](https://github.com/themacewielder)ㅤis ON THE NAUGHTY LIST
+
+🎄ㅤ[@pastelashes](https://github.com/pastelashes)ㅤis ON THE NAUGHTY LIST
+
+🎄ㅤ[@saezushi](https://github.com/saezushi)ㅤis ON THE NAUGHTY LIST
+
+🎄ㅤ[@Xingqiukisser](https://github.com/Xingqiukisser)ㅤis ON THE NAUGHTY LIST
+
+🎄ㅤ[@slimeciclee](https://github.com/slimeciclee)ㅤis ON THE NAUGHTY LIST
+
+🎄ㅤ[@itsjustryo](https://github.com/itsjustryo)ㅤis ON THE NAUGHTY LIST
+
+🎄ㅤ[@saezushi](https://github.com/saezushi)ㅤis ON THE NAUGHTY LIST
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310557340583300.gif" width="350"
 <p align="center"<div align="center">
 
