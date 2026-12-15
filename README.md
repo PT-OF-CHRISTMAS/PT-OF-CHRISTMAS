@@ -488,3 +488,24 @@ is ON THE NICE LIST
 
 ㅤ🎄[@surfacetensioned](https://github.com/surfacetensioned)
 is ON THE NICE LIST
+
+ㅤ🎄[@vampyrumspectrum](https://github.com/vampyrumspectrum)
+is ON THE NICE LISTㅤ
+
+🎄[@yaoiautism](https://github.com/yaoiautism)
+is ON THE NICE LISTㅤ
+
+🎄[@CosmeticStar](https://github.com/CosmeticStar)
+is ON THE NICE LISTㅤ
+
+🎄[@NariTheMakoSh4rk](https://github.com/NariTheMakoSh4rk)
+is ON THE NICE LISTㅤ
+
+🎄[@jaidensr](https://github.com/jaidensr)
+is ON THE NICE LIST
+ㅤ
+🎄[@theleaderofnull](https://github.com/theleaderofnull)
+is ON THE NICE LISTㅤ
+
+🎄[@kiwiconiccc](https://github.com/kiwiconiccc)
+is ON THE NICE LIST
