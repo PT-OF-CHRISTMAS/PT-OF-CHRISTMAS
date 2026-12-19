@@ -537,3 +537,6 @@ is ON THE NICE LISTㅤ
 
 🎄[@kiwiconiccc](https://github.com/kiwiconiccc)
 is ON THE NICE LIST
+
+ㅤ🎄[@siIenthiII](https://github.com/siIenthiII)
+is ON THE NICE LIST
