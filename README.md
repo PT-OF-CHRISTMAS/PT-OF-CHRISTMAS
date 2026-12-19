@@ -1,11 +1,11 @@
 <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310538738521276.gif" width="150">ㅤ<div align="center">
   </p>
-updated 12/15/26
+updated 12/19/26
 <div>
   
 <div align="center">
 </p>
-  updated today!
+  i might not update very often due to being busy for holidays:D i hope everyone has an amazing Christmas and new year<3
   
 Tell me if i missed your strawpage message whenever i update.. i have bad memory.. 
   
@@ -273,6 +273,14 @@ is ON THE NAUGHTY LIST
 🎄ㅤ[@itsjustryo](https://github.com/itsjustryo)ㅤis ON THE NAUGHTY LIST
 
 🎄ㅤ[@saezushi](https://github.com/saezushi)ㅤis ON THE NAUGHTY LIST
+
+🎄ㅤ[@Gajushi-TsM](https://github.com/Gajushi-TsM)ㅤis ON THE NAUGHTY LIST
+
+🎄ㅤ[@BIPH3NYL](https://github.com/BIPH3NYL)ㅤis ON THE NAUGHTY LIST
+
+🎄ㅤ[@Theamountoftearsiveunshed](https://github.com/Theamountoftearsiveunshed)ㅤis ON THE NAUGHTY LIST
+
+🎄ㅤ[@Xingqiukisser](https://github.com/Xingqiukisser)ㅤis ON THE NAUGHTY LIST
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310557340583300.gif" width="350"
 <p align="center"<div align="center">
 
