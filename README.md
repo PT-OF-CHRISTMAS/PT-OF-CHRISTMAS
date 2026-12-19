@@ -36,6 +36,10 @@ _DOUBLE HELL TRIPLE HELL NAUGHTY LIST_
 
 [@V0IBURBURGERS](https://github.com/V0IDBURGERS)
 [@kalashnicolas](https://github.com/kalashnicolas) [@aphnic](https://github.com/aphnic)[@timidcandle](https://github.com/timidcandle)[@UNLEASH-NOLI](https://github.com/UNLEASH-NOLI)[@Dandyzworldyuri](https://github.com/Dandyzworldyuri)[@sweetprecision](https://github.com/sweetprecision)
+[@snowtimereindeer](https://github.com/snowtimereindeer)
+[@stinkyrustyfork](https://github.com/stinkyrustyfork)
+[@kiwiconiccc](https://github.com/kiwiconiccc)
+
 
 <p align="center"
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310557340583300.gif" width="350">
