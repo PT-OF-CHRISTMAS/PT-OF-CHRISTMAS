@@ -258,9 +258,6 @@ is ON THE NAUGHTY LIST
 ㅤ🎄[@freelance-surgeon](https://github.com/freelance-surgeon)
 is ON THE NAUGHTY LIST
 
-ㅤ🎄[@artfufu](https://github.com/artfufu)
-is ON THE NAUGHTY LIST
-
 🎄ㅤ[@devanreedirl](https://github.com/devanreedirl)ㅤis ON THE NAUGHTY LIST
 
 🎄ㅤ[@MrNovalite](https://github.com/MrNovalite)ㅤis ON THE NAUGHTY LIST
@@ -543,6 +540,9 @@ is ON THE NICE LIST
 is ON THE NICE LIST
 
 ㅤ🎄[@kiwiconiccc](https://github.com/kiwiconiccc)
+is ON THE NICE LIST
+
+ㅤ🎄[@artfufu](https://github.com/artfufu)
 is ON THE NICE LIST
 
 ㅤ🎄[@siIenthiII](https://github.com/siIenthiII)
