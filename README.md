@@ -1,6 +1,6 @@
 <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310538738521276.gif" width="150">ㅤ<div align="center">
   </p>
-updated 12/19/26
+updated 12/21/26
 <div>
   
 <div align="center">
@@ -285,6 +285,19 @@ is ON THE NAUGHTY LIST
 🎄ㅤ[@Theamountoftearsiveunshed](https://github.com/Theamountoftearsiveunshed)ㅤis ON THE NAUGHTY LIST
 
 🎄ㅤ[@Xingqiukisser](https://github.com/Xingqiukisser)ㅤis ON THE NAUGHTY LIST
+
+🎄ㅤ[@tusugobrr](https://github.com/tusugobrr)
+is ON THE NAUGHTY LIST
+
+🎄ㅤ[@MobIsmissingID](https://github.com/MobIsmissingID)
+is ON THE NAUGHTY LIST
+
+🎄ㅤ[@iiknife](https://github.com/iiknife)
+is ON THE NAUGHTY LIST
+
+🎄ㅤ[@fIyingfinn](https://github.com/fIyingfinn)
+is ON THE NAUGHTY LIST
+
  <div align="center"><img src="https://file.garden/aiRQbQoBARDpXD-M/Tumblr_l_310557340583300.gif" width="350"
 <p align="center"<div align="center">
 
@@ -560,4 +573,9 @@ is ON THE NICE LIST
 ㅤ🎄[@Ov3rca5t](https://github.com/Ov3rca5t)
 is ON THE NICE LIST
 
+🎄ㅤ[@damon-hill](https://github.com/damon-hill)
+is ON THE NICE LIST
+
+🎄ㅤ[@Johnlennonsjoyfulnight](https://github.com/Johnlennonsjoyfulnight)
+is ON THE NICE LIST
 
