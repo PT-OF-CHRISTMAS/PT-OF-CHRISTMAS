@@ -5,7 +5,7 @@ updated 12/21/26
   
 <div align="center">
 </p>
-  i might not update very often due to being busy for holidays:D but i'll ut everyone in once i return. i hope everyone has an amazing Christmas and new year<3
+  i might not update very often due to being busy for holidays:D but i'll put everyone in once i return. i hope everyone has an amazing Christmas and new year<3
   
 Tell me if i missed your strawpage message whenever i update.. i have bad memory.. 
   
